@@ -1,0 +1,9 @@
+{
+  "name": "make-commit",
+  "version": "1.0.2",
+  "description": "Local delegate that uses ollama llama3.1 to analyze git diff and produce copy-pasteable git add + commit command pairs. Never pushes.",
+  "author": {
+    "name": "Rio Simpson"
+  },
+  "keywords": ["git", "commit", "ollama", "llama3.1"]
+}
